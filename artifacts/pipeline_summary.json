@@ -1,0 +1,25 @@
+{
+    "ingestion": {
+        "raw_data_path": "artifacts\\raw\\laptop_raw.csv"
+    },
+    "transformation": {
+        "transformer": "artifacts\\transformed\\preprocessor.joblib",
+        "train_csv": "artifacts\\transformed\\train.csv",
+        "test_csv": "artifacts\\transformed\\test.csv"
+    },
+    "model": {
+        "model_path": "artifacts\\model\\best_model.joblib",
+        "train_score": 0.9595787921549488,
+        "test_score": 0.8022529279653906
+    },
+    "evaluation": {
+        "RMSE": 16885.72427900839,
+        "MAE": 11009.054484803077,
+        "R2": 0.8022529279653906
+    },
+    "pushed": {
+        "versioned_path": "prediction\\models\\models\\best_model_20260527_141230.joblib",
+        "archived_previous_active": "prediction\\models\\archive\\current_model_20260527_141230.joblib",
+        "active_path": "prediction\\models\\models\\current_model.joblib"
+    }
+}

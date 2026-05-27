@@ -1,0 +1,16 @@
+venv
+
+.env
+
+
+
+env/
+__pycache__/
+*.ipynb
+logs/
+artifacts/raw/
+artifacts/unseen_test/
+prediction/models/archive/
+
+
+notebook

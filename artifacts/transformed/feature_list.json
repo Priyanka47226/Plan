@@ -1,0 +1,17 @@
+{
+  "num_cols": [
+    "\u00ef\u00bb\u00bf",
+    "Inches"
+  ],
+  "cat_cols": [
+    "Company",
+    "TypeName",
+    "ScreenResolution",
+    "Cpu",
+    "Ram",
+    "Memory",
+    "Gpu",
+    "OpSys",
+    "Weight"
+  ]
+}
